@@ -2,12 +2,8 @@
 
 ### I'm [Reece Cooper][homepage]
 
-A Platform Engineer from Englando. Currently, I am tinkering around with `Javascript` & `Python` - I seek to explore `Swift` and `Golang` in the near future for backend development, as well as minor frontend development.
+A Platform Engineer from Englando.
 
-[![Twitch Status](https://img.shields.io/twitch/status/justrlc?label=Livestream&style=for-the-badge)][twitch] 
-
-^^^ If you haven't noticed, I'm this little kid here
 
 [homepage]: https://rlc.cloud
-[twitter]: https://twitter.com/rlc_here
 [twitch]: https://www.twitch.tv/justrlc
